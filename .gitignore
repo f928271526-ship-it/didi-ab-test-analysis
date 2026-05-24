@@ -1,0 +1,16 @@
+*
+
+!README.md
+!.gitignore
+!portfolio/
+!portfolio/**
+
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.mplconfig/
+**/.mplconfig/
